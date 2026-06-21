@@ -157,4 +157,4 @@ Suggested: **LPPL 1.3c** (the standard choice for LaTeX packages) — adjust to 
 
 ## Author
 
-*Add your name / handle here.*
+*Marzio De Corato*
