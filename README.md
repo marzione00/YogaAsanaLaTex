@@ -153,7 +153,7 @@ These are schematic ideograms, not anatomical references: they are meant to labe
 
 ## License
 
-Suggested: **LPPL 1.3c** (the standard choice for LaTeX packages) — adjust to your preference before publishing.
+This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**. See [LICENSE](LICENSE) for details.
 
 ## Author
 
